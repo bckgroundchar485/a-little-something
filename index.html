@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A letter for you</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="ground" aria-hidden="true"></div>
+
+  <!-- Screen 1: closed envelope -->
+  <main id="start" class="screen">
+    <button id="envelope" type="button" aria-label="Open your letter">
+      <img src="images/closed.png.jpg" alt="Closed envelope">
+    </button>
+    <p class="hint">You've got mail! Tap to open</p>
+  </main>
+
+  <!-- Screen 2: open letter and message -->
+  <main id="letter" class="screen" hidden>
+    <h1>Merry Christmas</h1>
+    <img class="open-img" src="images/open.png.jpg" alt="Open envelope with a love letter">
+    <div class="paper">
+      <img src="images/paper.png.jpg" alt="">
+      <p id="message"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
